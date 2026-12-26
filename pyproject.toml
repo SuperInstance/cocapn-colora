@@ -23,3 +23,7 @@ Homepage = "https://github.com/SuperInstance/cocapn-colora"
 [tool.setuptools.packages.find]
 where = ["src"]
 include = ["cocapn_colora*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
